@@ -16,6 +16,7 @@ h1,h2{line-height:1.15;margin:0}a{color:var(--red)}:focus-visible{outline:3px so
 header{background:var(--rose)}header .in{padding-top:36px}h1{font-size:clamp(32px,6vw,52px);font-weight:900}
 header p{max-width:36em;margin:12px 0 0}header svg{display:block;width:100%;height:clamp(210px,38vw,380px)}
 </style>
+<div class="pg"><div class="pt"></div><div class="bd">
 <header><div class="in"><h1>크메르어 4영리 독음</h1><p>굵은 한글이 독음입니다. 실제 발음과 다르면 바로 아래 수정 칸에 고쳐 적고, 맞으면 비워 두세요. 쉬어 읽을 곳은 단어 사이의 칸을 누르면 / 가 들어갑니다. 칸 없이 보려면 “끊어 읽기 표시”를 끄세요. <span id="how">다 적은 뒤 맨 아래에서 수정 내용을 복사해 보내 주세요.</span></p></div>
 <svg viewBox="0 0 1000 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="사람과 하나님 사이의 골짜기를 십자가가 다리로 잇는 그림">
 <circle cx="735" cy="120" r="85" fill="#fff" opacity=".75"/>
@@ -65,17 +66,21 @@ footer{background:var(--rose);margin-top:56px;padding:36px 0 48px}footer li{marg
 <li>“찌윗”, “쏫”의 받침은 “ㄷ”처럼 끊고, “앗”(할 수 있다), “루엇”, “프닷”은 약한 “ㅈ” 느낌으로 닫습니다.</li>
 <li>4영리의 크메르어는 글자가 깨진 텍스트를 복원한 것이고, 축복 인사의 크메르어는 한글 독음과 뜻을 보고 적은 것입니다. 특히 “추정 복원” 표시가 있는 문장은 쓰기 전에 원어민에게 확인받으세요.</li>
 <li>“사이트에서 보기”의 글은 같은 내용의 다른 번역본이라 문장이 다릅니다.</li></ul></div></footer>
+</div><div class="pf"></div></div>
 <style>
-@page{size:A4 portrait;margin:12mm 15mm 14mm;@bottom-center{content:counter(page) " / " counter(pages);font:9pt sans-serif;color:#555}}
+/* 여백은 @page가 아니라 매 쪽 반복되는 .pt/.pf와 좌우 padding으로 만든다. 인쇄 창에서 여백을 "없음"으로 골라도 2cm가 유지된다. */
+@page{size:A4 portrait;margin:0}
+.pt,.pf{display:none}
 @media print{
+.pg{display:table;width:100%;padding:0 20mm;border-spacing:0}.bd{display:table-row-group}.pt{display:table-header-group;break-inside:avoid}.pf{display:table-footer-group;break-inside:avoid}.pt::before,.pf::before{content:"";display:block;height:20mm}
 :root,:root[data-theme]{color-scheme:light;--bg:#fff;--ink:#000;--soft:#444;--red:#000;--rose:#fff;--line:#ccc}
 body{font-size:10pt;line-height:1.45}.in{max-width:none;padding:0!important}
 nav,footer,#send,dialog,header svg,header p,.note,.head a,label.f,.sv,.o{display:none!important}
-h1{font-size:20pt}header{border:0}
+h1{font-size:20pt}header .in{padding-top:0!important}
 section{padding:5mm 0 0}.head{padding-bottom:1.5mm;border-bottom:1.2pt solid #000;break-after:avoid}h2{font-size:14pt}
-.row{padding:1.7mm 0;border-bottom:.5pt solid #ccc;break-inside:avoid}
+.row{padding:1.3mm 0;border-bottom:.5pt solid #ccc;break-inside:avoid}
 .n{font-size:8.5pt;font-weight:400;margin-right:2mm}.tag{font-size:8.5pt;padding:0;margin:0 2mm 0 0}.k{display:inline}.no-km .k{display:none}
-.k{font-size:calc(11pt*var(--s));line-height:1.75}.d{font-size:calc(13pt*var(--s));line-height:1.5;margin:0!important}.m{font-size:calc(10pt*var(--s))}.w{font-size:calc(8.5pt*var(--s));margin-top:.5mm!important}
+.k{font-size:calc(10.5pt*var(--s));line-height:1.7}.d{font-size:calc(12.5pt*var(--s));line-height:1.45;margin:0!important}.m{font-size:calc(10pt*var(--s))}.w{font-size:calc(8.5pt*var(--s));margin-top:.5mm!important}
 .d button{all:unset;font-weight:900;padding:0 1mm}.d button[aria-pressed=true]{color:#000;border:0;background:none}.d button[aria-pressed=false]{display:none}
 }
 </style>
