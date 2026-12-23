@@ -127,7 +127,7 @@ for(const i of['km','dok','ko'])$(i).onclick=()=>{st[i]=!st[i];if(st.km&&st.dok&
 $('minus').onclick=()=>{st.s=Math.max(.8,+(st.s-.1).toFixed(1));show()};$('plus').onclick=()=>{st.s=Math.min(1.6,+(st.s+.1).toFixed(1));show()};
 show();
 // 구글 Apps Script 배포 주소. 비어 있으면 저장 버튼 없이 복사 방식으로만 동작합니다.
-const API='';
+const API='https://script.google.com/macros/s/AKfycbyCBVuulRlu3y9mLpYx_r5RMTiyXpjiqaNPNWxRtkuBcIyV6nIAjlzrxard-BCXWJS2WA/exec';
 let draft={},server={},edit=true;
 try{draft=JSON.parse(localStorage.getItem('km4fix')||'{}')}catch(e){}
 draft=Object.assign({},window.claude?.hot?.data?.fix,draft);
