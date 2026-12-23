@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>크메르어 4영리 독음</title>
+<meta name="claude:search" content="크메르어 축복 인사와 4영리를 문장마다 크메르어, 한글 독음, 한국어 뜻으로 나란히 보여 주는 읽기 연습 페이지. 크메르어나 독음, 뜻을 가리고 연습할 수 있고 글자 크기를 바꿀 수 있다. 독음마다 원어민이 고쳐 적는 수정 칸과 단어 사이를 눌러 끊어 읽기(/)를 표시하는 기능이 있고, 적은 내용을 한 번에 복사한다. 붉은 절벽 사이에 십자가 다리가 놓인 그림으로 시작한다. Khmer Four Spiritual Laws reading guide.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&family=Noto+Sans+Khmer:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0a10);--ink:light-dark(#2a0c14,#fbe9ec);--soft:light-dark(#6d4a52,#cfa9b1);--red:light-dark(#a80f34,#ff8ba2);--rose:light-dark(#ffdfe4,#3a121d);--line:light-dark(#edccd2,#4d2330);--s:1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:140px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+.in{max-width:1000px;margin:auto;padding-inline:max(16px,4vw)}
+h1,h2{line-height:1.15;margin:0}a{color:var(--red)}:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--rose)}header .in{padding-top:36px}h1{font-size:clamp(32px,6vw,52px);font-weight:900}
+header p{max-width:36em;margin:12px 0 0}header svg{display:block;width:100%;height:clamp(210px,38vw,380px)}
+</style>
+<header><div class="in"><h1>크메르어 4영리 독음</h1><p>굵은 한글이 독음입니다. 실제 발음과 다르면 바로 아래 수정 칸에 고쳐 적고, 맞으면 비워 두세요. 쉬어 읽을 곳은 단어 사이의 칸을 누르면 / 가 들어갑니다. 칸 없이 보려면 “끊어 읽기 표시”를 끄세요. <span id="how">다 적은 뒤 맨 아래에서 수정 내용을 복사해 보내 주세요.</span></p></div>
+<svg viewBox="0 0 1000 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="사람과 하나님 사이의 골짜기를 십자가가 다리로 잇는 그림">
+<circle cx="735" cy="120" r="85" fill="#fff" opacity=".75"/>
+<path d="M-600 250Q200 190 420 262T1600 235V380H-600Z" fill="#e58a9c" opacity=".55"/>
+<path d="M-600 200H345Q362 206 352 238L372 290L350 330L362 380H-600Z" fill="#a80f34"/><path d="M345 200Q362 206 352 238L372 290L350 330L362 380H300L318 300L296 250L310 200Z" fill="#760620"/>
+<path d="M1600 200H655Q638 206 648 238L628 290L650 330L638 380H1600Z" fill="#a80f34"/><path d="M655 200Q638 206 648 238L628 290L650 330L638 380H670L682 310L664 250L676 200Z" fill="#cf3a5a"/>
+<path d="M484 60H516V380H484Z" fill="#fff"/><path d="M320 178H680V206H320Z" fill="#fff"/><path d="M508 60H516V178H508ZM508 206H516V380H508ZM320 200H680V206H320Z" fill="#e9b3be"/>
+<g fill="#fff" font-size="26" font-weight="700" text-anchor="middle" font-family="Noto Sans KR,sans-serif"><text x="255" y="262">사람</text><text x="255" y="296" font-size="22" font-weight="400">모누</text><text x="745" y="262">하나님</text><text x="745" y="296" font-size="22" font-weight="400">쁘레아</text></g>
+</svg></header>
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{padding-block:6px}.links,.tools{display:flex;gap:4px 8px;flex-wrap:wrap;align-items:center}.links{gap:0 16px;overflow-x:auto;flex-wrap:nowrap}
+.links a{flex:none;line-height:44px;font-weight:700;text-decoration:none}
+button{font:inherit;font-size:15px;min-height:44px;min-width:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:none;color:var(--soft);cursor:pointer}
+button[aria-pressed=true]{background:#a80f34;border-color:#a80f34;color:#fff}
+</style>
+<nav><div class="in"><div class="links" id="links"></div><div class="tools"><button id="km" aria-pressed="true">크메르어</button><button id="dok" aria-pressed="true">독음</button><button id="ko" aria-pressed="true">뜻</button><button id="brk" aria-pressed="true">끊어 읽기 표시</button><button id="minus" aria-label="글자 작게">가−</button><button id="plus" aria-label="글자 크게">가+</button></div></div></nav>
+<style>
+section{padding:44px 0 8px}.head{display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline;justify-content:space-between;border-bottom:4px solid #a80f34;padding-bottom:12px}
+h2{font-size:clamp(26px,4vw,36px);font-weight:900}.row{padding:20px 0;border-bottom:1px solid var(--line)}
+.row p{margin:0}.k{font:400 calc(19px*var(--s))/1.9 "Noto Sans Khmer","Khmer OS","Khmer Sangam MN",sans-serif}.d{font-size:calc(22px*var(--s));font-weight:700;line-height:1.55;color:var(--red);margin:4px 0!important}.m{font-size:calc(16px*var(--s));color:var(--soft)}
+.tag{display:inline-block;font-size:14px;font-weight:700;background:var(--rose);padding:2px 10px;border-radius:4px;margin:0 6px 6px 0}
+.n{font-size:14px;font-weight:700;color:var(--soft);margin-right:8px}
+.w{font-size:calc(14px*var(--s));color:var(--soft);margin-top:4px!important}
+.note{margin:16px 0 0;padding:12px 16px;background:var(--rose);border-radius:6px}
+.d i{font-style:normal;font-weight:900;color:var(--ink);padding:0 .3em}
+.d button{min-width:34px;min-height:40px;padding:0;margin:2px 3px;font-size:calc(18px*var(--s));font-weight:900;border-style:dashed;vertical-align:middle;color:var(--soft)}
+.d button[aria-pressed=true]{border-style:solid;color:#fff}
+.o{font-size:calc(14px*var(--s));color:var(--soft)}
+.sv{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:14px;color:var(--soft)}.sv[hidden]{display:none}
+.sv button,dialog .go{background:#a80f34;border-color:#a80f34;color:#fff;font-weight:700}.sv button:disabled{opacity:.4;cursor:default}
+dialog{border:0;border-radius:8px;padding:24px;width:min(92vw,380px);background:var(--bg);color:var(--ink)}dialog::backdrop{background:#0009}dialog p{margin:0 0 12px}dialog div{display:flex;gap:8px;margin-top:14px}
+input{font:inherit;min-height:44px;padding:0 12px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:min(100%,260px)}
+label.f{display:block;font-size:14px;font-weight:700;color:var(--soft);margin:6px 0 10px}
+textarea{display:block;width:100%;min-height:48px;margin-top:4px;padding:10px 12px;font:400 calc(18px*var(--s))/1.5 "Noto Sans KR",sans-serif;color:var(--ink);background:var(--bg);border:2px dashed var(--red);border-radius:6px;resize:vertical;field-sizing:content}
+textarea.on{border-style:solid;background:var(--rose)}
+#send{padding-top:44px}#send p{margin:12px 0}#copy{background:#a80f34;border-color:#a80f34;color:#fff;font-weight:700}#out{min-height:160px;margin-top:12px;font-size:16px}
+@media print{#greet{break-after:page}nav,#send,header svg{display:none}.row{break-inside:avoid}textarea{min-height:60px}}
+.no-km .k,.no-dok .d,.no-dok .o,.no-ko .m,.no-ko .w{display:none}
+footer{background:var(--rose);margin-top:56px;padding:36px 0 48px}footer li{margin:8px 0}footer ul{padding-left:20px;max-width:44em}
+</style>
+<main class="in" id="main"></main>
+<dialog id="ask"><form method="dialog"><p id="askt"></p><label class="f" for="code">확인 코드</label><input id="code" autocomplete="off"><div><button class="go" value="ok">저장</button><button value="no" formnovalidate>취소</button></div></form></dialog>
+<div class="in" id="send"><h2>수정 내용 보내기</h2><p><b id="cnt">0</b>개 문장에 수정 내용이 있습니다. 복사한 뒤 메신저나 메일에 붙여 넣어 보내 주세요.</p><button id="copy">수정 내용 복사</button> <span id="msg" role="status"></span><textarea id="out" readonly hidden aria-label="보낼 수정 내용"></textarea></div>
+<footer><div class="in"><h2>읽을 때 참고</h2><ul>
+<li>ㄲ, ㄸ, ㅃ, ㅉ와 ㅋ, ㅌ, ㅍ, ㅊ는 뜻을 가르는 소리이므로 구분해서 읽습니다.</li>
+<li>“쁘레아”, “크농”, “츠깡”의 첫 “으”는 거의 들리지 않게 붙여 읽습니다.</li>
+<li>“찌윗”, “쏫”의 받침은 “ㄷ”처럼 끊고, “앗”(할 수 있다), “루엇”, “프닷”은 약한 “ㅈ” 느낌으로 닫습니다.</li>
+<li>4영리의 크메르어는 글자가 깨진 텍스트를 복원한 것이고, 축복 인사의 크메르어는 한글 독음과 뜻을 보고 적은 것입니다. 특히 “추정 복원” 표시가 있는 문장은 쓰기 전에 원어민에게 확인받으세요.</li>
+<li>“사이트에서 보기”의 글은 같은 내용의 다른 번역본이라 문장이 다릅니다.</li></ul></div></footer>
+<script>{
+const S=[
+["greet","축복 인사",0,[
+["ព្រះយេស៊ូវស្រលាញ់អ្នក។","쁘레아 예수 쓰럴란 네악","예수님께서 당신을 사랑하십니다","",0,"쁘레아 예수 예수님 · 쓰럴란 사랑하다 · 네악 당신"],
+["ព្រះយេស៊ូវស្រលាញ់ប្អូន។","쁘레아 예수 쓰럴란 쁘온","예수님이 너를 사랑하셔","",0,"쁘온 = 너 (아이에게, 원래 뜻 “동생”)"],
+["ចូរជឿព្រះយេស៊ូវ នោះប្អូន និងគ្រួសារប្អូន នឹងបានសង្គ្រោះ។","쪼 쯔으어 쁘레아 예수, / 누ㅎ 쁘온 니응 끄루어싸 쁘온 / 능 반 썽끄루ㅎ","예수님을 믿으라. 그러면 너와 네 가족이 구원을 받을 것이다","사도행전 16:31",0,"쪼 ~하라 · 쯔으어 믿다 · 누ㅎ 그러면 · 니응 ~와 · 끄루어싸 가족 · 능 반 ~받을 것 · 썽끄루ㅎ 구원"],
+["ព្រះអម្ចាស់គង់នៅជាមួយប្អូន។","쁘레아 엄므짜ㅎ / 꿍 너으 찌어 무어이 쁘온","주님께서 너와 함께 계셔","",0,"엄므짜ㅎ 주님 · 꿍 너으 계시다 · 찌어 무어이 함께"]]],
+["law1","제1원리",1,[
+["ព្រះមានផែនការសំរាប់ជីវិតអ្នក","쁘레아 미은 파엔까 썸랍 찌윗 네악","하나님은 당신의 삶을 위한 계획을 가지고 계십니다","제목"],
+["ព្រះស្រលាញ់អ្នក ហើយទ្រង់មានផែនការដ៏អស្ចារ្យសំរាប់ជីវិតអ្នក។","쁘레아 쓰럴란 네악, 하어이 뜨룽 미은 파엔까 더 어짜 썸랍 찌윗 네악.","하나님은 당신을 사랑하시며, 당신의 삶을 위한 놀라운 계획을 가지고 계십니다."],
+["ប៉ុន្តែមនុស្សជាច្រើនបដិសេធព្រះពរនេះ ដោយសារតែអំពើបាបរបស់គេ។","뽄따에 모누 찌어 쯔라언 빠데싸엣 쁘레아 뽀 니, 다오이싸 따에 엄뻐 밥 로버 께.","그러나 많은 사람이 자기 죄 때문에 이 축복을 거절합니다."]]],
+["law2","제2원리",2,[
+["មនុស្សគ្រប់គ្នាមានបាប ហើយបានឃ្លាតចេញពីព្រះ។","모누 끄룹 크니어 미은 밥, 하어이 반 클리엇 쩬 삐 쁘레아.","모든 사람은 죄가 있고 하나님에게서 떠났습니다."],
+["ដូច្នេះហើយបានជាគេមិនដឹងនូវផែនការសំរាប់ជីវិតគេនោះ និងមិនអាចដកពិសោធន៍នូវក្តីស្រលាញ់របស់ព្រះបាន។","도우츠네 하어이 반 찌어 께 먼 덩 너우 파엔까 썸랍 찌윗 께 누, 능 먼 앗 덕 삐싸옷 너우 끄데이 쓰럴란 로버 쁘레아 반.","그래서 자기 삶을 위한 계획을 알지 못하고, 하나님의 사랑을 체험할 수 없습니다."],
+["គ្រប់ៗគ្នាសុទ្ធតែបានប្រព្រឹត្តអំពើបាប ហើយគ្មានសិរីរុងរឿងរបស់ព្រះជាម្ចាស់នៅជាមួយ","끄룹 끄룹 크니어 쏫 따에 반 쁘러쁘릇 엄뻐 밥, 하어이 크미언 쎄레이 룽르엉 로버 쁘레아 찌어 머짜 너으 찌어무어이.","모든 사람이 죄를 지어 하나님의 영광이 함께하지 않습니다.","로마서 3:23"],
+["ព្រះបង្កើតមនុស្សមកសំរាប់អោយមានទំនាក់ទំនងជាមួយព្រះ","쁘레아 벙까엇 모누 목 썸랍 아오이 미은 뚬네악 뚬농 찌어무어이 쁘레아.","하나님은 사람을 하나님과 교제하도록 창조하셨습니다."],
+["ប៉ុន្តែដោយសារតែភាពចចេសរឹងរូសនោះ មនុស្សបានជ្រើសរើសផ្លូវដើរដោយខ្លួនឯង ហើយធ្វើអោយទំនាក់ទំនងជាមួយព្រះត្រូវបានកាត់ផ្តាច់។","뽄따에 다오이싸 따에 피업 쩌쩨 릉루 누, 모누 반 쯔러 러 플러우 다으 다오이 클루언 아엥, 하어이 트워 아오이 뚬네악 뚬농 찌어무어이 쁘레아 뜨러우 반 깟 프닷.","그러나 고집 때문에 스스로 자기 길을 택했고, 하나님과의 관계가 끊어졌습니다."],
+["ព្រះដ៏វិសុទ្ធ = មនុស្សមានបាប","쁘레아 더 위쏫 = 모누 미은 밥","거룩하신 하나님 = 죄 있는 사람","그림"],
+["ដ្យាក្រាមនេះបង្ហាញថាព្រះបរិសុទ្ធ ហើយមនុស្សមានពេញដោយអំពើបាប។","디아끄람 니 벙한 타 쁘레아 버리쏫, 하어이 모누 미은 뻰 다오이 엄뻐 밥.","이 그림은 하나님은 거룩하시고 사람은 죄로 가득함을 보여 줍니다."],
+["អំពើបាបបានកាត់ផ្តាច់ទំនាក់ទំនងរវាងព្រះនិងមនុស្ស។","엄뻐 밥 반 깟 프닷 뚬네악 뚬농 로위엉 쁘레아 능 모누.","죄가 하나님과 사람의 관계를 끊었습니다."],
+["មនុស្សនៅតែបន្តដើម្បីអោយបានទៅដល់ព្រះ ដើម្បីអោយមានជីវិតបរិបូរ ដោយការខិតខំព្យាយាមក្នុងជីវិត ខំរស់ជាមនុស្សល្អ ទស្សនវិជ្ជា ឬការកាន់សាសនា ជាដើម។","모누 너으 따에 번떠 다음베이 아오이 반 떠으 덜 쁘레아, 다음베이 아오이 미은 찌윗 버리보, 다오이 까 컷컴 삐어이엄 크농 찌윗, 컴 루어 찌어 모누 러어, 뚜어싸낙 윗찌어, 르 까 깐 싸쓰나 찌어 다음.","사람은 하나님께 이르고 풍성한 삶을 얻으려고 노력, 선행, 철학, 종교 등으로 계속 애씁니다.","",1]]],
+["law3","제3원리",3,[
+["ព្រះយេស៊ូវគ្រីស្ទគឺជាព្រះតែមួយគត់ ដែលអាចជួយមនុស្សអោយរួចពីបាបបាន។","쁘레아 예쑤 끄리 끄 찌어 쁘레아 따에 무어이 꿋, 다엘 앗 쭈어이 모누 아오이 루엇 삐 밥 반.","예수 그리스도는 사람을 죄에서 구할 수 있는 유일한 분입니다."],
+["តាមរយៈទ្រង់អ្នកអាចស្គាល់និងដកពិសោធន៍នូវក្តីស្រលាញ់របស់ទ្រង់ និងយល់ពីផែនការរបស់ទ្រង់សំរាប់ជីវិតអ្នកបាន។","땀 로예악 뜨룽, 네악 앗 쓰꼬알 능 덕 삐싸옷 너우 끄데이 쓰럴란 로버 뜨룽, 능 유얼 삐 파엔까 로버 뜨룽 썸랍 찌윗 네악 반.","그분을 통해 하나님의 사랑을 알고 체험하며, 당신을 위한 계획을 알 수 있습니다."],
+["ទ្រង់បានសុគតនៅផែនដីនេះ ហើយបានរស់ពីសុគតឡើងវិញ។","뜨룽 반 쏘꾸엇 너으 파엔데이 니, 하어이 반 루어 삐 쏘꾸엇 라응 윈.","그분은 이 땅에서 죽으시고 다시 살아나셨습니다."],
+["ទ្រង់ជាផ្លូវតែមួយគត់សំរាប់អោយយើងបែរទៅរកព្រះវិញបាន។","뜨룽 찌어 플러우 따에 무어이 꿋, 썸랍 아오이 여응 바에 떠으 록 쁘레아 윈 반.","그분은 우리가 하나님께 돌아갈 수 있는 유일한 길입니다."],
+["ទ្រង់បានសង់ស្ពានសំរាប់អោយយើងអាចឆ្លងទៅដល់ព្រះបាន ដោយការបញ្ជូនព្រះយេស៊ូវគ្រីស្ទអោយសុគតលើឈើឆ្កាងក្នុងលោកិយនេះ ដើម្បីសងថ្លៃបាបរបស់យើង។","뜨룽 반 썽 쓰삐언 썸랍 아오이 여응 앗 츨렁 떠으 덜 쁘레아 반, 다오이 까 번쭌 쁘레아 예쑤 끄리 아오이 쏘꾸엇 러 처 츠깡 크농 로께이 니, 다음베이 썽 틀라이 밥 로버 여응.","하나님은 예수님을 보내 십자가에서 우리 죗값을 치르게 하심으로, 건너갈 다리를 놓으셨습니다."],
+["ឥឡូវនេះអ្នកបានយល់ពីច្បាប់ទាំងបីប្រការនេះហើយ តែវានៅមិនទាន់គ្រប់គ្រាន់នៅឡើយទេ។","에이러우 니 네악 반 유얼 삐 츠밥 떼앙 베이 쁘러까 니 하어이, 따에 위어 너으 먼 또안 끄룹끄로안 너으 라으이 떼.","이제 세 가지 원리를 아셨지만, 아직 충분하지 않습니다."]]],
+["law4","제4원리",4,[
+["យើងត្រូវទទួលព្រះយេស៊ូវទុកជាព្រះអង្គសង្គ្រោះដោយផ្ទាល់ខ្លួន។","여응 뜨러우 또뚜얼 쁘레아 예쑤 뚝 찌어 쁘레아 엉 썽끄루어 다오이 프또알 클루언.","우리는 예수님을 구주로 직접 영접해야 합니다."],
+["នោះយើងនឹងអាចយល់ ហើយដកពិសោធន៍នូវក្តីស្រលាញ់របស់ទ្រង់ និងផែនការសំរាប់ជីវិតអ្នកដែរ។","누 여응 능 앗 유얼, 하어이 덕 삐싸옷 너우 끄데이 쓰럴란 로버 뜨룽, 능 파엔까 썸랍 찌윗 네악 다에.","그러면 하나님의 사랑과 당신의 삶을 위한 계획을 알고 체험하게 됩니다."],
+["យើងត្រូវតែទទួលព្រះយេស៊ូវគ្រីស្ទ។","여응 뜨러우 따에 또뚜얼 쁘레아 예쑤 끄리.","우리는 반드시 예수 그리스도를 영접해야 합니다."],
+["រីឯអស់អ្នកដែលបានទទួលព្រះអង្គ គឺអស់អ្នកដែលជឿលើព្រះនាមព្រះអង្គ ព្រះអង្គប្រទានអោយគេអាចទៅជាបុត្ររបស់ព្រះជាម្ចាស់។","리아에 어 네악 다엘 반 또뚜얼 쁘레아 엉, 끄 어 네악 다엘 쯔어 러 쁘레아 니엄 쁘레아 엉, 쁘레아 엉 쁘러띠언 아오이 께 앗 떠으 찌어 봇 로버 쁘레아 찌어 머짜.","그분을 영접한 사람, 곧 그 이름을 믿는 사람에게 하나님의 자녀가 되게 하셨습니다.","요한복음 1:12"],
+["ព្រះអង្គសង្គ្រោះបងប្អូន ដោយសារព្រះគុណ តាមរយៈជំនឿ។","쁘레아 엉 썽끄루어 벙쁘온 다오이싸 쁘레아 꾼, 땀 로예악 쭘느어.","하나님이 은혜로, 믿음을 통해 여러분을 구원하셨습니다.","에베소서 2:8"],
+["ការសង្គ្រោះមិនមែនមកពីបងប្អូនទេ គឺជាព្រះអំណោយទានរបស់ព្រះជាម្ចាស់","까 썽끄루어 먼 멘 목 삐 벙쁘온 떼, 끄 찌어 쁘레아 엄나오이 띠언 로버 쁘레아 찌어 머짜.","구원은 여러분에게서 난 것이 아니라 하나님의 선물입니다.","에베소서 2:8"],
+["ហើយក៏មិនមែនមកពីមនុស្សប្រព្រឹត្តអំពើល្អដែរ ដើម្បីកុំអោយនរណាម្នាក់អួតខ្លួនបាន។","하어이 꺼 먼 멘 목 삐 모누 쁘러쁘릇 엄뻐 러어 다에, 다음베이 꼼 아오이 노나 므네악 우엇 클루언 반.","선행으로 된 것도 아니니, 아무도 자랑하지 못하게 하려는 것입니다.","에베소서 2:9"]]],
+["bless","축복과 초청",8,[
+["ប្រសិនបើអ្នកទទួលព្រះយេស៊ូវគ្រីស្ទជាព្រះសង្គ្រោះ នោះអ្នកនឹងបានទទួលព្រះពរទាំងនោះ។","쁘러썬 바으 네악 또뚜얼 쁘레아 예쑤 끄리 찌어 쁘레아 썽끄루어, 누 네악 능 반 또뚜얼 쁘레아 뽀 떼앙 누.","예수님을 구주로 영접하면 이런 축복을 받습니다."],
+["ព្រះយេស៊ូវនឹងយាងមកគង់ក្នុងចិត្តអ្នក","쁘레아 예쑤 능 이엉 목 꿍 크농 쩟 네악.","예수님이 당신 마음에 오셔서 거하십니다."],
+["អំពើបាបរបស់អ្នកត្រូវបានអត់ទោសអោយ។","엄뻐 밥 로버 네악 뜨러우 반 엇또 아오이.","당신의 죄가 용서받습니다."],
+["អ្នកក្លាយជាកូនរបស់ព្រះ និងសាសន៍ស្ថានសួគ៌។","네악 끌라이 찌어 꼰 로버 쁘레아, 능 싸 쓰탄 쑤어.","당신은 하나님의 자녀와 천국 백성이 됩니다."],
+["អ្នកនឹងចាប់ផ្តើមនូវជីវិតដ៏បរិបូរ ដែលព្រះបង្កើតអ្នកក្នុងគោលបំណងនោះឯង។","네악 능 짭 프다음 너우 찌윗 더 버리보, 다엘 쁘레아 벙까엇 네악 크농 꼴범넝 누 아엥.","하나님이 뜻하신 풍성한 삶을 시작하게 됩니다."],
+["ឥឡូវនេះតើអ្នកព្រមទទួលព្រះយេស៊ូវគ្រីស្ទទុកជាព្រះអង្គសង្គ្រោះឬទេ?","에이러우 니 따으 네악 쁘롬 또뚜얼 쁘레아 예쑤 끄리 뚝 찌어 쁘레아 엉 썽끄루어 르 떼?","지금 예수 그리스도를 구주로 영접하시겠습니까?","초청"]]],
+["pray","영접기도",6,[
+["ការអធិស្ឋានយាងព្រះអម្ចាស់មកគង់ក្នុងចិត្ត","까 아티탄 이엉 쁘레아 엄짜 목 꿍 크농 쩟","주님을 마음에 모시는 기도","제목"],
+["ព្រះអម្ចាស់យេស៊ូវអើយ ទូលបង្គំជាមនុស្សមានបាប។","쁘레아 엄짜 예쑤 아으이, 뚤벙꿈 찌어 모누 미은 밥.","주 예수님, 저는 죄인입니다."],
+["ទូលបង្គំបានវង្វេង ទូលបង្គំមិនដឹងថាទូលបង្គំមកពីណាទេ ហើយមិនដឹងថារស់ដើម្បីអ្វីទេ ហើយក៏មិនដឹងថាត្រូវទៅទីណាដែរ។","뚤벙꿈 반 웡웽. 뚤벙꿈 먼 덩 타 뚤벙꿈 목 삐 나 떼, 하어이 먼 덩 타 루어 다음베이 어웨이 떼, 하어이 꺼 먼 덩 타 뜨러우 떠으 띠 나 다에.","저는 방황했습니다. 어디서 왔는지, 왜 사는지, 어디로 가는지 몰랐습니다."],
+["សូមអត់ទោសអំពើបាបដល់ទូលបង្គំ ដោយព្រះលោហិតដ៏បរិសុទ្ធរបស់ទ្រង់ផង។","쏨 엇또 엄뻐 밥 덜 뚤벙꿈, 다오이 쁘레아 로헛 더 버리쏫 로버 뜨룽 펑.","주님의 거룩한 피로 제 죄를 용서해 주세요."],
+["ទូលបង្គំសូមទទួលទ្រង់ទុកជាព្រះអង្គសង្គ្រោះ ដែលបានសុគតលើឈើឆ្កាង និងឈ្នះសេចក្តីស្លាប់ ដោយបានរស់ពីសុគតឡើងវិញនោះ។","뚤벙꿈 쏨 또뚜얼 뜨룽 뚝 찌어 쁘레아 엉 썽끄루어, 다엘 반 쏘꾸엇 러 처 츠깡, 능 츠네아 쌕끄데이 쓸랍 다오이 반 루어 삐 쏘꾸엇 라응 윈 누.","십자가에서 죽으시고 부활로 죽음을 이기신 주님을 구주로 영접합니다.","",1],
+["ទូលបង្គំសូមអរព្រះគុណ ដែលបានសង្គ្រោះជីវិតទូលបង្គំ។","뚤벙꿈 쏨 어 쁘레아 꾼 다엘 반 썽끄루어 찌윗 뚤벙꿈.","제 생명을 구원해 주셔서 감사합니다."],
+["ទូលបង្គំអធិស្ឋានក្នុងព្រះនាមព្រះយេស៊ូវគ្រីស្ទ។ អាម៉ែន។","뚤벙꿈 아티탄 크농 쁘레아 니엄 쁘레아 예쑤 끄리. 아멘.","예수 그리스도의 이름으로 기도합니다. 아멘."]]]];
+const n=(s,i)=>s[1]+' '+(i+1);
+const $=i=>document.getElementById(i),R=document.documentElement;
+$('links').innerHTML=S.map(s=>`<a href="#${s[0]}">${s[1]}</a>`).join('');
+$('main').innerHTML=S.map(s=>`<section id="${s[0]}"><div class="head"><h2>${s[1]}</h2>${s[2]?`<a href="https://knowgod.com/km-KH/tool/v1/fourlaws/${s[2]}">사이트에서 보기</a>`:''}</div>${s[0]==='greet'?'<p class="note">이 네 문장은 원래 한글 독음만 있던 자료입니다. 크메르어는 독음과 뜻을 보고 추정해 적은 것이니, 한글 독음과 뜻을 기준으로 자연스러운 말인지 봐 주세요.</p>':''}${s[3].map((r,i)=>`<div class="row"><span class="n">${n(s,i)}</span>${r[3]?`<span class="tag">${r[3]}</span>`:''}${r[4]?'<span class="tag">추정 복원</span>':''}<p class="k" lang="km">${r[0]}</p><p class="d"></p><p class="o" hidden></p><label class="f">독음 수정<textarea class="fix" data-o="${r[1]}" data-l="${n(s,i)}" id="fix-${s[0]}-${i+1}" rows="1"></textarea></label><div class="sv" hidden><button>이 문장 저장</button><span role="status"></span></div><p class="m">${r[2]}</p>${r[5]?`<p class="w">${r[5]}</p>`:''}</div>`).join('')}</section>`).join('');
+let st={s:1};try{st=Object.assign(st,JSON.parse(localStorage.getItem('km4')||'{}'))}catch(e){}
+const show=()=>{for(const i of['km','dok','ko']){$(i).setAttribute('aria-pressed',!st[i]);$('main').classList.toggle('no-'+i,!!st[i])}R.style.setProperty('--s',st.s);try{localStorage.setItem('km4',JSON.stringify(st))}catch(e){}};
+for(const i of['km','dok','ko'])$(i).onclick=()=>{st[i]=!st[i];if(st.km&&st.dok&&st.ko)st[i]=false;show()};
+$('minus').onclick=()=>{st.s=Math.max(.8,+(st.s-.1).toFixed(1));show()};$('plus').onclick=()=>{st.s=Math.min(1.6,+(st.s+.1).toFixed(1));show()};
+show();
+// 구글 Apps Script 배포 주소. 비어 있으면 저장 버튼 없이 복사 방식으로만 동작합니다.
+const API='';
+let draft={},server={},edit=true;
+try{draft=JSON.parse(localStorage.getItem('km4fix')||'{}')}catch(e){}
+draft=Object.assign({},window.claude?.hot?.data?.fix,draft);
+const F=[...document.querySelectorAll('.fix')];
+const tidy=t=>t.replace(/\s*\/[\s\/]*/g,' / ').replace(/\s+/g,' ').trim().replace(/^\/ | \/$/g,'');
+const bare=t=>tidy(t).replace(/ \/ /g,' ');
+const val=t=>draft[t.id]??server[t.id]??'';
+const dirty=t=>t.id in draft&&tidy(draft[t.id])!==(server[t.id]||'');
+const bar=(t,m)=>{const v=t.closest('.row').querySelector('.sv'),d=dirty(t);v.firstChild.disabled=!d;v.lastChild.textContent=m??(d?'아직 저장하지 않았습니다.':'')};
+const esc=t=>t.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const draw=t=>{
+  const row=t.closest('.row'),now=tidy(val(t))||t.dataset.o,w=now.split(' ');let h='',k=0;
+  w.forEach((x,i)=>{
+    if(x==='/')return;
+    h+=esc(x);
+    if(i===w.length-1)return;
+    const on=w[i+1]==='/';
+    h+=edit?` <button data-k="${k}" aria-pressed="${on}" aria-label="${esc(x)} 뒤에서 끊기">${on?'/':'·'}</button> `:on?' <i>/</i> ':' ';
+    k++;
+  });
+  row.querySelector('.d').innerHTML=h;
+  const o=row.querySelector('.o');o.hidden=bare(now)===bare(t.dataset.o);o.textContent='처음 독음: '+t.dataset.o;
+  bar(t);
+};
+const mark=()=>{let c=0;for(const t of F){const on=!!tidy(val(t));t.classList.toggle('on',on);c+=on}$('cnt').textContent=c;return c};
+const keep=()=>{try{localStorage.setItem('km4fix',JSON.stringify(draft))}catch(e){}$('msg').textContent='';$('out').hidden=true;mark()};
+const all=()=>{for(const t of F){if(document.activeElement!==t)t.value=val(t);draw(t)}mark()};
+for(const t of F)t.oninput=()=>{draft[t.id]=t.value;draw(t);keep()};
+$('main').addEventListener('click',e=>{
+  const b=e.target.closest('.d button');if(!b)return;
+  const t=b.closest('.row').querySelector('.fix'),w=(tidy(val(t))||t.dataset.o).split(' '),k=+b.dataset.k;let c=-1;
+  for(let i=0;i<w.length;i++)if(w[i]!=='/'&&++c===k){w[i+1]==='/'?w.splice(i+1,1):w.splice(i+1,0,'/');break}
+  const v=w.join(' ');t.value=draft[t.id]=v===t.dataset.o?'':v;draw(t);keep();
+  b.isConnected||t.closest('.row').querySelector(`.d [data-k="${k}"]`)?.focus();
+});
+$('brk').onclick=()=>{edit=!edit;$('brk').setAttribute('aria-pressed',edit);F.forEach(draw)};
+window.claude?.hot?.snapshot?.(()=>({fix:draft}));
+all();
+if(API){
+  $('send').hidden=true;$('how').textContent='고친 문장마다 “이 문장 저장”을 누르면 모두가 보는 페이지에 바로 반영됩니다.';
+  document.querySelectorAll('.sv').forEach(v=>v.hidden=false);
+  let code='';try{code=localStorage.getItem('km4code')||''}catch(e){}
+  const load=async()=>{try{const j=await(await fetch(API)).json();if(j.ok&&JSON.stringify(j.data)!==JSON.stringify(server)){server=j.data;all()}return j.ok}catch(e){return false}};
+  load().then(ok=>{if(!ok)F.forEach(t=>bar(t,'저장된 내용을 불러오지 못했습니다. 새로고침해 주세요.'))});
+  setInterval(()=>{if(!document.hidden)load()},60000);
+  addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
+  const askCode=m=>new Promise(res=>{const d=$('ask');d.returnValue='';$('askt').textContent=m;$('code').value=code;d.onclose=()=>res(d.returnValue==='ok'?$('code').value.trim():'');d.showModal();$('code').focus()});
+  const save=async t=>{
+    if(!code&&!(code=await askCode('처음 한 번만 적으면 이 기기에 기억됩니다.')))return;
+    const text=tidy(draft[t.id]);bar(t,'저장하는 중입니다.');t.closest('.row').querySelector('.sv button').disabled=true;
+    try{
+      const j=await(await fetch(API,{method:'POST',body:JSON.stringify({code,items:[{id:t.id,label:t.dataset.l,orig:t.dataset.o,text}]})})).json();
+      if(!j.ok)throw j.error;
+      server={...server,[t.id]:text};if(!text)delete server[t.id];
+      if(tidy(draft[t.id]??'')===text)delete draft[t.id];
+      try{localStorage.setItem('km4code',code)}catch(e){}
+      keep();draw(t);if(!dirty(t))bar(t,'저장했습니다.');
+    }catch(e){
+      if(e==='code'){code='';try{localStorage.removeItem('km4code')}catch(x){}bar(t);code=await askCode('확인 코드가 맞지 않습니다. 다시 적어 주세요.');if(code)return save(t);return}
+      bar(t,'저장하지 못했습니다. 적은 내용은 이 기기에 남아 있으니 다시 눌러 주세요.');
+    }
+  };
+  $('main').addEventListener('click',e=>{const b=e.target.closest('.sv button');if(b)save(b.closest('.row').querySelector('.fix'))});
+}
+$('copy').onclick=async()=>{
+ if(!mark()){$('msg').textContent='아직 적은 수정 내용이 없습니다.';return}
+ const o=$('out');o.value='크메르어 4영리 독음 수정\n\n'+S.flatMap(s=>s[3].map((r,i)=>{const t=$('fix-'+s[0]+'-'+(i+1)),v=tidy(val(t));return v?`[${n(s,i)}]\n${r[0]}\n현재: ${r[1]}\n${bare(v)===bare(r[1])?'끊어 읽기':'수정'}: ${v}\n`:''})).filter(Boolean).join('\n');
+ o.hidden=false;
+ try{await navigator.clipboard.writeText(o.value);$('msg').textContent='복사했습니다.'}catch(e){o.focus();o.select();$('msg').textContent='아래 글을 직접 복사해 주세요.'}
+};
+}</script></body></html>
